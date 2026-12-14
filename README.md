@@ -1,8 +1,6 @@
 ![](https://komarev.com/ghpvc/?username=abubakkarsiddik123&style=for-the-badge)
 
-<img alt="Coding"  src="./abu_bakkar_siddik.png"/>
-
-
+<img alt="Abu Bakkar Siddik — Full-Stack Web Developer" src="./banner.svg" width="100%" />
 
 <h1 align="center">
   <a href="https://git.io/typing-svg">
@@ -13,11 +11,8 @@
   </a>
 </h1>
 
-
-
 <hr/>
 <img align="right" height="250" width="365" alt="" src="10_coding_dribbble.gif" />
-
 
 ### 👨‍💻 About Me
 
@@ -27,11 +22,7 @@
 - 🤖 **Exploring:** AI Engineering, LangChain, RAG and AI Agents.
 - 📫 **Contact:** [abubakkar872884@gmail.com](mailto:abubakkar872884@gmail.com)
 
-
-
 <hr/>
-
-
 
 ## 🌐 FOLLOW ME ON SOCIALS:
 
@@ -87,5 +78,3 @@
     width="100%"
   />
 </p>
-
-
