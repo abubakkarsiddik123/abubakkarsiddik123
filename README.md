@@ -1,6 +1,6 @@
 ![](https://komarev.com/ghpvc/?username=abubakkarsiddik123&style=for-the-badge)
 
-<img alt="Coding"  src="./abu_bakkar_siddik.png"/>
+<img alt="Coding"  src="./abu-bakkar-premium.svg" width="100%" />
 
 
 
